@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:lab1/pages/repice_list_page.dart';
+import 'package:lab1/pages/home_page.dart';
 
 void main() {
   runApp(const MyApp());
@@ -15,7 +15,7 @@ class MyApp extends StatelessWidget {
       title: 'Список рецептов',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(primarySwatch: Colors.blue),
-      home: const RepiceListPage(),
+      home: const HomePage(),
     );
   }
 }

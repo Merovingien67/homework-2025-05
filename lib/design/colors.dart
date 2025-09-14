@@ -8,3 +8,8 @@ const Color cardColor = Color(0XFFFFFFFF);
 const Color cardDescriptionColor = Color(0XFF000000);
 // цвет метки времени элемента списка
 const Color cardCookingTimeColor = Color(0XFF2ECC71);
+// свет страницы входа
+const Color logingPageColor = Color(0XFF2ECC71);
+
+//BottomNavigationBar
+const Color selectedItemColor = Color(0XFF2ECC71);

@@ -18,7 +18,7 @@ class RecipeManager {
       ),
       Recipe(
         id: 2,
-        name: 'Стейк из говядины по-грузински',
+        name: 'Стейк из говядины по-грузински с кукурузой',
         duration: 35,
         photo: recipe3Image,
       ),

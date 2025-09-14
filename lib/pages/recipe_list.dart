@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:lab1/pages/repice_item_card.dart';
+import '../pages/recipe_item_card.dart';
 import '../design/size.dart';
 import '../data/recipe_manager.dart';
 import '../models/recipe.dart';
 
-class RepiceList extends StatelessWidget {
+class RecipeList extends StatelessWidget {
   final List<Recipe> recipes = RecipeManager().getRecipes();
   @override
   Widget build(BuildContext context) {
@@ -17,8 +17,8 @@ class RepiceList extends StatelessWidget {
           return const SizedBox(height: heightMarginsCard);
         },
         itemBuilder: (BuildContext context, int index) {
-          final recipe = recipes[index];
-          return ItemCard(recipe: recipe);
+          //final recipe = recipes[index];
+          return ItemCard(recipe: recipes[index]);
         },
       ),
     );

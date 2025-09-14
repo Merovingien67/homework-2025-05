@@ -26,6 +26,7 @@ class ItemCard extends StatelessWidget {
 
 Widget _title(Recipe recipe) {
   return Expanded(
+    // Expanded задаёт ширину карточки по ширене экрана, без него текст уходит за границу
     child: Padding(
       padding: const EdgeInsets.only(
         left: leftPaddinfTextCard,
